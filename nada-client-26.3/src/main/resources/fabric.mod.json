@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "nada",
+  "version": "${version}",
+  "name": "Nada Client",
+  "description": "Modular client. First module: music player with now-playing HUD.",
+  "environment": "client",
+  "entrypoints": { "client": ["id.nada.client.NadaClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
